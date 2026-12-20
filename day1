@@ -1,0 +1,62 @@
+# Java Full Stack Masterclass — Learning Progress
+
+## Student Profile
+- Goal: Java Full Stack Developer
+- Current level: Beginner
+- IDE: Eclipse
+- Daily study: 2–3 hours
+
+## Day 1 — Java Introduction and First Program
+
+**Status: COMPLETED**
+
+### Topics learned
+- Introduction to Java
+- Basic understanding of JDK, JRE and JVM
+- Java class structure
+- `public static void main(String[] args)`
+- `System.out.println()`
+- Creating a Java project in Eclipse
+- Creating and running a Java class
+
+### Practical work completed
+- Created Eclipse Java project.
+- Created package: `com.example.javabasics`
+- Created class: `HelloWorld`
+- Successfully compiled and ran the program.
+
+### Working program
+
+```java
+package com.example.javabasics;
+
+public class HelloWorld {
+
+    public static void main(String[] args) {
+
+        System.out.println("Hello World!");
+        System.out.println("My Java Journey Starts Today!");
+        System.out.println("I will become a Full Stack Developer!");
+
+    }
+}
+```
+
+### Result
+Successfully printed all three messages in the Eclipse Console.
+
+### Next lesson
+**Day 2 — Java Variables and Data Types**
+
+Topics:
+- What is a variable?
+- Why do we need variables?
+- How to declare and initialize variables
+- Java primitive data types
+- Difference between declaration and initialization
+- Printing variable values
+- Practical exercises
+
+### Progress
+- Day 1: Completed
+- Day 2: Not started
